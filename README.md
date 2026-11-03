@@ -18,7 +18,7 @@ I build and ship digital products, and I make sure they work. Over 4+ years I've
 
 - 🏦 Owned the roadmaps for **2 internet banking platforms** delivered to **5 microfinance banks**, and cut a limit-increase process from **1–2 days to 10 minutes** while staying compliant
 - 🩺 Run a **400-test automated regression suite** and have logged **300+ defects** on a live telemedicine platform
-- 🎓 Grew adoption of an edtech product by **30%** to **100+ schools**
+- 🎓 Grew adoption of an edtech product by **30%** to **200+ schools**
 - 🌍 Ran AI awareness programmes reaching **1,000+ people** and privacy tooling supporting **30+ NGOs**
 - 🔐 **ISC2 Certified in Cybersecurity (CC)**
 
