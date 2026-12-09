@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Israel%20Isiaka&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Product%20%C2%B7%20Quality%20%C2%B7%20AI&descAlignY=58&descSize=18" width="100%" alt="Israel Isiaka" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Israel%20Isiaka&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Privacy&descAlignY=58&descSize=18" width="100%" alt="Israel Isiaka" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=2C5364&center=true&vCenter=true&width=640&lines=Software+engineer+and+QA+engineer;Technical+product+manager;Building+AI+tools+that+people+can+trust;MSc+Artificial+Intelligence%2C+University+of+Salford" alt="Software engineer, QA engineer, technical product manager, MSc AI student" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=2C5364&center=true&vCenter=true&width=640&lines=AI+engineer;Machine+learning+and+deep+learning;Building+AI+tools+that+people+can+trust;MSc+Artificial+Intelligence%2C+University+of+Salford" alt="AI engineer, machine learning and deep learning, MSc AI student" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <p align="center">
   <b>Jump to a repo:</b><br/>
-  <a href="https://github.com/israelIsiaka/ngo-privacy-helper">ngo-privacy-helper</a> ·
+  <a href="https://github.com/israelIsiaka/encryptra">encryptra</a> ·
   <a href="https://github.com/israelIsiaka/demo-studio">demo-studio</a> ·
   <a href="https://github.com/israelIsiaka/ai-audio-detector">ai-audio-detector</a> ·
   <a href="https://github.com/israelIsiaka/deadline-demo">deadline-demo</a> ·
@@ -25,12 +25,15 @@
 
 ### About me
 
-I build software and test it properly. For the last 4+ years I've worked in QA and technical product roles on banking, telemedicine and education products, and I'm now doing an MSc in Artificial Intelligence (Machine Learning, Data Mining) at the University of Salford.
+I'm an AI engineer with a background as a software engineer in test. For the last 4+ years I've built, tested and shipped products in healthcare, banking and education, and I'm now doing an MSc in Artificial Intelligence at the University of Salford, covering deep learning, machine learning and data mining, big data and natural language processing.
+
+- I launched [Encryptra](https://getencryptra.com), a free desktop app that lets organisations use AI tools and chatbots without exposing people's personal data.
+- I built a classifier that tells AI-generated speech from real speech with 99.95% accuracy.
 
 - At Digicore I owned the roadmaps for 2 internet banking platforms used by 5 microfinance banks, and cut the limit-increase process from 1 to 2 business days down to 10 minutes.
 - At Mobihealth I run a 400-test Cypress regression suite every night and have logged 300+ defects on a live telemedicine platform.
 - At Izesan, adoption grew 30% to 200+ schools after we relaunched the product for schools.
-- At Trusted Tech Africa I worked on [NGO Privacy Helper](https://github.com/israelIsiaka/ngo-privacy-helper), privacy software that supports 30+ NGOs, and our AI awareness videos have reached 1,000+ people.
+- As AI Research Project Coordinator at Trusted Tech Africa, our privacy software supports 30+ NGOs and our AI awareness videos have reached 1,000+ people.
 - I hold the ISC2 Certified in Cybersecurity (CC) certificate.
 
 ### Featured repositories
@@ -38,11 +41,11 @@ I build software and test it properly. For the last 4+ years I've worked in QA a
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/israelIsiaka/ngo-privacy-helper">ngo-privacy-helper</a></h4>
-      <p>A free desktop app for Windows and macOS that lets NGO staff use AI tools without exposing the people they serve. It hides personal details before text goes to an AI tool and puts them back in the reply, encrypts files with their own keys, and strips location data from photos. Everything stays on the staff member's computer, and the rules follow the Nigeria Data Protection Act 2023 and GDPR.</p>
+      <h4><a href="https://github.com/israelIsiaka/encryptra">encryptra</a></h4>
+      <p>A free desktop app for Windows, macOS and Linux that lets organisations use AI tools without exposing the people they serve. It hides personal details before text goes to an AI tool and puts them back in the reply, encrypts files and strips location data from photos. It runs fully offline and follows the Nigeria Data Protection Act 2023, GDPR and HIPAA Safe Harbor. Download it at <a href="https://getencryptra.com">getencryptra.com</a>.</p>
       <p>
         <img src="https://img.shields.io/badge/Desktop%20app-2C5364?style=flat-square" alt="Desktop app" />
-        <img src="https://img.shields.io/badge/Windows%20%7C%20macOS-203A43?style=flat-square" alt="Windows %7C macOS" />
+        <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-203A43?style=flat-square" alt="Windows, macOS and Linux" />
         <img src="https://img.shields.io/badge/Privacy-6E40C9?style=flat-square" alt="Privacy" />
         <img src="https://img.shields.io/badge/AI%20safety-0F2027?style=flat-square" alt="AI safety" />
       </p>
@@ -133,10 +136,11 @@ On the product side I write PRDs, plan roadmaps and work in Agile/Scrum teams.
 
 ### What I'm doing now
 
-- Software QA Engineer at Mobihealth International, testing a live telemedicine platform
-- Program and Project Manager at Trusted Tech Africa, working on AI awareness and privacy for NGOs
+- Senior Software QA Engineer at Mobihealth International, testing a live telemedicine platform
+- AI Research Project Coordinator at Trusted Tech Africa, working on AI awareness and privacy for NGOs
+- Building [Encryptra](https://getencryptra.com)
 - MSc Artificial Intelligence at the University of Salford
 
-I'm open to AI Engineer, Product Manager and Software QA Engineer roles in Manchester.
+I'm open to AI Engineer, AI Researcher and ML Engineer roles in Manchester.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" alt="" />
